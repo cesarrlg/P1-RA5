@@ -1,0 +1,48 @@
+Volem definir un estil per diferents planes d'un mateix portal. Quin mètode és el més adient fer servir?
+Con el .css
+
+
+Tenim un document on apliquem un estil amb el mètode Internal Style Sheet a les etiquetes, i volem particularitzar una etiqueta determinada. Quin mètode o tècnica faries servir?
+inline style
+
+
+Si volem aplicar un estil en una plana per moltes etiquetes, encara que no siguin del mateix tipus (p.ex: <p> i <h1>), quins selectors faries servir? Posa l’exemple:
+una classe: .texto {color: blue}
+
+
+
+
+Si volem aplicar un estil en una plana per etiquetes que estiguin a un estat determinat, quins selectors faries servir? Posa l’exemple:
+pseudoclasses: a:hover { color: red; }
+
+
+
+
+Quina és la prioritat (de més prioritària a menys) a l'hora d'aplicar un estil sobre una determinada etiqueta,  dels tres mètodes que disposem?
+inline style 2. internal style 3. external style
+
+
+Podem posar més d'una classe a una única etiqueta?
+si, separadas por espacios
+
+
+Podem posar una única classe a més d’una etiqueta, encara que aquesta sigui diferent ?
+si
+
+
+Posa un exemple si volem aplicar un estil únicament a una etiqueta de tipus <p>, per posar-li el text en color vermell, aplicant el mètode Internal Style.
+<style> p { color: red; } </style>
+
+
+Quins inconvenients veus en l'ús del mètode Internal Style Sheet.
+se hace muy pesado y lento el crear las webs
+
+
+Podem fer servir més d'una etiqueta amb el mateix id?
+no
+
+
+Si tenim una etiqueta del tipus <p> continguda dins d'una etiqueta <div>, i a la primera li apliquem un text de color vermell i a la segona un text de color verd, quin color apareixerà al text del paràgraf?
+rojo, porque tiene preferencia
+
+
